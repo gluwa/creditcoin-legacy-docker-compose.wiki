@@ -1,0 +1,1 @@
+<div align="center"><img src="https://assets.website-files.com/5cd8f83521be615eeb4fe16f/5cd900523d256b00adf2aa51_creditcoin%20logo-p-500.png" alt="Creditcoin" width="200"/></div>
